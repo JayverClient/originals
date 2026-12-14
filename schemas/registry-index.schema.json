@@ -1,0 +1,25 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"https://jayverclient.github.io/originals/schemas/registry-index.schema.json",
+ "title":"Jayver Originals Registry Index","type":"object","additionalProperties":false,
+ "required":["schemaVersion","generatedAt","engines"],
+ "properties":{
+  "schemaVersion":{"const":1},
+  "generatedAt":{"type":"string","format":"date-time"},
+  "engines":{"type":"array","items":{"type":"object","additionalProperties":false,
+   "required":["id","name","version","description","category","manifest","icon","documentation","bundle"],
+   "properties":{
+    "id":{"type":"string","pattern":"^[a-z0-9][a-z0-9-]{1,62}$"},
+    "name":{"type":"string","minLength":1,"maxLength":80},
+    "version":{"type":"string","pattern":"^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)(?:-[0-9A-Za-z.-]+)?(?:\\+[0-9A-Za-z.-]+)?$"},
+    "description":{"type":"string","minLength":1,"maxLength":500},
+    "category":{"type":"string","minLength":1,"maxLength":40},
+    "manifest":{"type":"string","pattern":"^engines/[a-z0-9][a-z0-9-]{1,62}/manifest\\.json$"},
+    "icon":{"type":"string","pattern":"^engines/[a-z0-9][a-z0-9-]{1,62}/icon\\.png$"},
+    "documentation":{"type":"string","pattern":"^engines/[a-z0-9][a-z0-9-]{1,62}/docs\\.md$"},
+    "bundle":{"type":"object","additionalProperties":false,"required":["url","sha256","sizeBytes"],
+     "properties":{"url":{"type":"string","format":"uri"},"sha256":{"type":"string","pattern":"^[a-f0-9]{64}$"},"sizeBytes":{"type":"integer","minimum":1,"maximum":52428800}}}
+   }
+  }}
+ }
+}

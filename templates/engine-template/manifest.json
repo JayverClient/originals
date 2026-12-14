@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "sample-original",
+  "name": "Sample Original Engine",
+  "version": "1.0.0",
+  "description": "A reference package demonstrating the Jayver Originals manifest contract.",
+  "category": "utility",
+  "publisher": { "name": "Engine Publisher", "url": "https://example.com" },
+  "license": { "spdx": "MIT", "file": "LICENSE" },
+  "icon": "icon.png",
+  "documentation": "docs.md",
+  "changelog": "changelog.md",
+  "bundle": { "file": "sample-original.zip" },
+  "compatibility": {
+    "jayver": ">=1.0.0",
+    "operatingSystems": ["windows", "macos", "linux"],
+    "minecraft": [],
+    "loaders": ["vanilla", "fabric", "forge", "neoforge", "quilt"]
+  },
+  "dependencies": [],
+  "conflicts": [],
+  "jep": {
+    "protocol": "jep/1.0",
+    "runtime": { "type": "python", "entrypoint": "sample-original.zip", "minRuntimeVersion": "3.10" },
+    "permissions": [],
+    "hooks": [],
+    "uiSchema": { "kpis": [], "controls": [], "actions": [] }
+  }
+}
