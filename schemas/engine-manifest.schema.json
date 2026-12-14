@@ -7,7 +7,7 @@
  "properties":{
   "schemaVersion":{"const":1},"id":{"type":"string","pattern":"^[a-z0-9][a-z0-9-]{1,62}$"},
   "name":{"type":"string","minLength":1,"maxLength":80},
-  "version":{"type":"string","pattern":"^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9]*)(?:-[0-9A-Za-z.-]+)?(?:\\+[0-9A-Za-z.-]+)?$"},
+  "version":{"type":"string","pattern":"^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)(?:-[0-9A-Za-z.-]+)?(?:\\+[0-9A-Za-z.-]+)?$"},
   "description":{"type":"string","minLength":1,"maxLength":500},"category":{"type":"string","minLength":1,"maxLength":40},
   "publisher":{"type":"object","additionalProperties":false,"required":["name"],"properties":{"name":{"type":"string","minLength":1,"maxLength":100},"url":{"type":"string","format":"uri"}}},
   "license":{"type":"object","additionalProperties":false,"required":["spdx","file"],"properties":{"spdx":{"type":"string","minLength":1,"maxLength":80},"file":{"const":"LICENSE"}}},
