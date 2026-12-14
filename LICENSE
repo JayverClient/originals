@@ -1,0 +1,73 @@
+JAYVER ORIGINALS REGISTRY — PROPRIETARY LICENSE AND COPYRIGHT NOTICE
+Copyright (c) 2026 Mad Compile and NISPAX InfoTech. All Rights Reserved.
+
+1. DEFINITIONS
+   (a) "Licensors" means Mad Compile and NISPAX InfoTech, collectively.
+   (b) "Registry" means this repository (JayverClient/originals), including its
+       directory structure, index manifests, schemas, automation workflows,
+       first-party documentation, and associated Jayver branding and artwork.
+   (c) "Jayver" means the official Jayver desktop application distributed by
+       Licensors.
+   (d) "Engine" means any individual software module, package, bundle, script,
+       documentation, or asset hosted within a subdirectory under `engines/`.
+   (e) "Engine Owner" means the individual developer, contributor, or legal
+       entity designated as the copyright holder in an Engine's respective
+       `LICENSE` file or `manifest.json`.
+
+2. OWNERSHIP AND RESERVATION OF RIGHTS
+   (a) Registry and Brand Assets. All right, title, and interest in and to the
+       Registry, the Jayver name, trademarks, trade dress, and first-party
+       visual assets are and shall remain the exclusive property of Licensors.
+   (b) Individual Engines. Copyright and all intellectual property rights in
+       each Engine remain exclusively with its respective Engine Owner(s).
+       Hosting or indexing an Engine in this Registry does not transfer
+       ownership of that Engine to Licensors or to any third party.
+   (c) All rights not expressly granted herein are strictly reserved by
+       Licensors and the respective Engine Owners.
+
+3. LIMITED LICENSE GRANT
+   Subject to full compliance with this License, Licensors grant you a limited,
+   non-exclusive, non-transferable, non-sublicensable, revocable license to
+   access, inspect, and download Registry metadata and authorized Engines
+   solely for use with the official Jayver application.
+
+4. RESTRICTIONS
+   Except as expressly permitted by applicable law or by a separate written
+   agreement with the relevant rights holder(s), you shall not:
+   (a) redistribute, mirror, resell, sublicense, or bundle the Registry or any
+       proprietary Engine into any third-party or competing launcher, client,
+       store, or commercial product;
+   (b) modify, reverse engineer, decompile, or create derivative works from
+       proprietary Registry assets or proprietary Engines;
+   (c) remove, obscure, or alter any copyright, trademark, attribution, or
+       licensing notices contained in the Registry or any Engine; or
+   (d) use the names, logos, or marks of Jayver, Mad Compile, NISPAX InfoTech,
+       or any Engine Owner to imply endorsement or affiliation without prior
+       written consent.
+
+5. PRECEDENCE OF PER-ENGINE LICENSES
+   Each Engine directory may contain its own `LICENSE` file and licensing
+   metadata in `manifest.json`. To the extent any Engine is governed by a
+   separate open-source or proprietary license, the terms of that Engine's
+   `LICENSE` file shall control with respect to that specific Engine in the
+   event of any conflict with this document.
+
+6. DISCLAIMER OF WARRANTIES
+   THE REGISTRY AND ALL ENGINES ARE PROVIDED "AS IS" AND "AS AVAILABLE,"
+   WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+   TO THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+   PURPOSE, TITLE, AND NON-INFRINGEMENT.
+
+7. LIMITATION OF LIABILITY
+   TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL
+   LICENSORS OR ANY ENGINE OWNER BE LIABLE FOR ANY INDIRECT, INCIDENTAL,
+   SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING LOSS OF DATA,
+   PROFITS, OR SYSTEM INTERRUPTION) ARISING OUT OF OR IN CONNECTION WITH THE
+   USE OF OR INABILITY TO USE THE REGISTRY OR ANY ENGINE, EVEN IF ADVISED OF
+   THE POSSIBILITY OF SUCH DAMAGES.
+
+8. TERMINATION
+   Any rights granted to you under this License shall terminate automatically
+   and without notice if you breach any of its terms. Upon termination, you
+   must cease all unauthorized use and destroy all unauthorized copies of
+   proprietary Registry materials and Engines in your possession.
